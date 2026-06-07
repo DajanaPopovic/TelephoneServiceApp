@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.StanjeOpremeController"
+      spacing="10">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Stanje opreme" style="-fx-font-size: 18px;"/>
+
+    <TableView fx:id="tabelaOpreme" prefHeight="400" prefWidth="600">
+        <columns>
+            <TableColumn fx:id="colIdOprema" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="nazivCol" text="Naziv" prefWidth="150"/>
+            <TableColumn fx:id="tipCol" text="Tip" prefWidth="150"/>
+            <TableColumn fx:id="modelCol" text="Model" prefWidth="150"/>
+            <TableColumn fx:id="brendCol" text="Brend" prefWidth="150"/>
+            <TableColumn fx:id="cijenaCol" text="Cijena" prefWidth="100"/>
+            <TableColumn fx:id="kolicinaCol" text="Količina" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>
+
+

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.AzuriranjeOpremeController"
+      spacing="10" >
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Ažuriranje opreme" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="ID opreme:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfIdOprema" GridPane.rowIndex="0" GridPane.columnIndex="1" editable="false"/>
+
+        <Label text="Naziv:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfNaziv" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Cena:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfCijena" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Tip:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfTip" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="ID Telefon:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfIdTelefon" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="ID Brend:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfIdBrend" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="ID Model:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <TextField fx:id="tfIdModel" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="center_right">
+        <Button fx:id="btnSacuvaj" text="Sačuvaj" onAction="#sacuvajIzmene"/>
+        <Button fx:id="btnOtkazi" text="Otkaži" onAction="#otkazi"/>
+    </HBox>
+</VBox>
+

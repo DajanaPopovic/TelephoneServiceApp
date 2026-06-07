@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.ZavrsenePopravkeTelefonaController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+
+    <Label text="Završene popravke" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="tabelaZavrsenePopravke" prefHeight="400" prefWidth="800">
+        <columns>
+            <TableColumn fx:id="colIdPopravka" text="ID popravke"/>
+            <TableColumn fx:id="colKupacId" text="ID kupca" />
+            <TableColumn fx:id="colZaposleniId" text="ID zaposlenog" />
+            <TableColumn fx:id="colTelefonId" text="ID telefona"/>
+            <TableColumn fx:id="colOpis" text="Opis"/>
+            <TableColumn fx:id="colDatumZavrsetka" text="Datum završetka popravke"/>
+            <TableColumn fx:id="colCijena" text="Cijena" />
+        </columns>
+    </TableView>
+
+</VBox>
+
+

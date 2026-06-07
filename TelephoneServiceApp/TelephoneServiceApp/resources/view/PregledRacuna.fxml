@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+
+<AnchorPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.PregledRacunaController" prefWidth="800" prefHeight="500">
+    <TableView fx:id="racuniTableView" layoutX="14" layoutY="14" prefWidth="770" prefHeight="450">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID"/>
+            <TableColumn fx:id="iznosColumn" text="Iznos"/>
+            <TableColumn fx:id="datumColumn" text="Datum"/>
+            <TableColumn fx:id="nacinPlacanjaColumn" text="Način plaćanja"/>
+            <TableColumn fx:id="kupacColumn" text="Kupac ID"/>
+            <TableColumn fx:id="zaposleniColumn" text="Zaposleni ID"/>
+            <TableColumn fx:id="akcijaColumn" text="Akcije"/>
+        </columns>
+    </TableView>
+</AnchorPane>

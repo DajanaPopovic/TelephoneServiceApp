@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.PretragaOpremeFilterController" alignment="CENTER">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Pretraga opreme sa filterima" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <HBox spacing="10">
+        <ComboBox fx:id="cbIdOpreme" promptText="ID opreme" />
+        <ComboBox fx:id="cbNaziv" promptText="Naziv opreme" />
+        <ComboBox fx:id="cbTip" promptText="Tip opreme" />
+        <ComboBox fx:id="cbBrend" promptText="Naziv brenda" />
+        <ComboBox fx:id="cbModel" promptText="Naziv modela" />
+        <TextField fx:id="tfMaxCijena" promptText="Max cijena" />
+        <Button text="Filtriraj" onAction="#filtrirajOpremu" />
+        <Button text="Resetuj filter" onAction="#resetujFilter" />
+    </HBox>
+
+    <TableView fx:id="tabelaOpreme" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" />
+            <TableColumn fx:id="colNaziv" text="Naziv" />
+            <TableColumn fx:id="colTip" text="Tip" />
+            <TableColumn fx:id="colCijena" text="Cijena" />
+            <TableColumn fx:id="colKolicina" text="Količina" />
+            <TableColumn fx:id="colModel" text="Model" />
+            <TableColumn fx:id="colBrend" text="Brend" />
+            <TableColumn fx:id="colAkcija" text="Akcija" />
+        </columns>
+    </TableView>
+</VBox>
+
+
+
+

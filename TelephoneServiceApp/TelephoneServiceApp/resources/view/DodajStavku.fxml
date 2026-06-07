@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controller.DodajStavkuController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+
+    <Label text="Dodaj Stavku na Račun" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+
+    <HBox spacing="10">
+        <Label text="Telefon:"/>
+        <ComboBox fx:id="telefonCombo" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Oprema:"/>
+        <ComboBox fx:id="opremaCombo" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Popravka (Telefon):"/>
+        <ComboBox fx:id="popravkaTelefonCombo" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Popravka (Oprema):"/>
+        <ComboBox fx:id="popravkaOpremaCombo" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Količina:"/>
+        <TextField fx:id="kolicinaField" prefWidth="80"/>
+    </HBox>
+
+    <Label fx:id="statusLabel" textFill="red" wrapText="true"/>
+
+    <Button text="Dodaj stavku" onAction="#handleDodaj" prefWidth="150"/>
+
+</VBox>
+

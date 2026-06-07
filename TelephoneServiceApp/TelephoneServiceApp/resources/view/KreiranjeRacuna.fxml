@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.KreiranjeRacunaController">
+
+    <top>
+        <VBox spacing="10" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <HBox spacing="20" alignment="CENTER_LEFT">
+                <Label text="Ukupna cijena:"/>
+                <Label fx:id="ukupnaCijenaLabel" text="0.00" style="-fx-font-weight: bold;"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Kupac ID:"/>
+                <ComboBox fx:id="kupacComboBox" prefWidth="200"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Zaposleni ID:"/>
+                <ComboBox fx:id="zaposleniComboBox" prefWidth="200"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Način plaćanja:"/>
+                <ComboBox fx:id="nacinPlacanjaComboBox" prefWidth="200" promptText="Izaberite način plaćanja"/>
+            </HBox>
+        </VBox>
+    </top>
+
+
+
+
+
+    <center>
+        <TableView fx:id="stavkeTable" prefHeight="300" prefWidth="600">
+            <columns>
+                <TableColumn text="Opis" fx:id="opisColumn"/>
+                <TableColumn text="Količina" fx:id="kolicinaColumn"/>
+                <TableColumn text="Cijena" fx:id="cijenaColumn"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="20" alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Button text="Dodaj stavku" onAction="#handleDodajStavku"/>
+            <Button text="Sačuvaj račun" onAction="#handleSacuvajRacun"/>
+        </HBox>
+    </bottom>
+</BorderPane>
+
+
+
+

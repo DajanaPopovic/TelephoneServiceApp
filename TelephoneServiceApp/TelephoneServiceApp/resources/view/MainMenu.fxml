@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controller.MainMenuController"
+      spacing="10" alignment="CENTER">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+
+    <Label text="Dobrodošli!" style="-fx-font-size: 20px;" />
+
+    <Button fx:id="btnPretragaTelefonaFilter" text="Pretraga telefona" />
+    <Button fx:id="btnStanjeTelefona" text="Stanje telefona" />
+    <Button fx:id="btnPretragaOpremeFilter" text="Pretraga opreme" />
+    <Button fx:id="btnStanjeOpreme" text="Stanje opreme" />
+    <Button fx:id="btnDodajTelefon" text="Dodavanje telefona" />
+    <Button fx:id="btnDodajOprema" text="Dodavanje opreme" />
+    <Button fx:id="btnZavrsenePopravke" text="Pregled završenih popravki telefona" />
+    <Button fx:id="btnPopravkeUToku" text="Pregled popravki telefona u toku" />
+    <Button fx:id="btnUnosServisnogNaloga" text="Unos servisnog naloga za telefon" />
+    <Button fx:id="btnZavrsenePopravkeOprema" text="Pregled završenih popravki opreme" />
+    <Button fx:id="btnPopravkeUTokuOprema" text="Pregled popravki opreme u toku" />
+    <Button fx:id="btnUnosServisnogNalogaOprema" text="Unos servisnog naloga za opremu" />
+    <Button fx:id="btnPregledRacuna" text="Pregled izdatih računa" />
+    <Button fx:id="btnKreirajRacun" text="Kreiranje računa" />
+
+
+</VBox>

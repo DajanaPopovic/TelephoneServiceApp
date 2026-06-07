@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.time.LocalDate?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.UnosServisnogNalogaOpremaController"
+            prefWidth="500" prefHeight="400">
+    <children>
+        <VBox spacing="10" alignment="CENTER" layoutX="50" layoutY="20" prefWidth="400">
+            <Label text="Unos servisnog naloga oprema" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+            <HBox spacing="10">
+                <Label text="Kupac ID:"/>
+                <TextField fx:id="kupacIdField" />
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Zaposleni ID:"/>
+                <TextField fx:id="zaposleniIdField" />
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Oprema ID:"/>
+                <TextField fx:id="opremaIdField" />
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Opis popravke:"/>
+                <TextField fx:id="opisField" />
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Datum završetka:"/>
+                <DatePicker fx:id="datumZavrsetkaPicker" />
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Cijena (KM):"/>
+                <TextField fx:id="cijenaField" />
+            </HBox>
+
+            <Button text="Sačuvaj nalog" onAction="#sacuvajNalog"/>
+            <Label fx:id="statusLabel" style="-fx-text-fill: green;"/>
+        </VBox>
+    </children>
+</AnchorPane>

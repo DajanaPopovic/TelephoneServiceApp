@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.DodajOpremuController" alignment="CENTER">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Dodaj novu opremu" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <TextField fx:id="tfNaziv" promptText="Naziv opreme" />
+    <TextField fx:id="tfCijena" promptText="Cijena" />
+    <TextField fx:id="tfTip" promptText="Tip opreme" />
+    <ComboBox fx:id="cbTelefon" promptText="Izaberi telefon" />
+    <ComboBox fx:id="cbBrend" promptText="Izaberi brend" />
+    <ComboBox fx:id="cbModel" promptText="Izaberi model" />
+
+
+
+    <Button text="Dodaj opremu" onAction="#dodajOprema" />
+    <Label fx:id="lblStatus" textFill="green" />
+</VBox>
